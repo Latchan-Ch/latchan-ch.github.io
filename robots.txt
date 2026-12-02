@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latchan-ch.github.io/sitemap.xml

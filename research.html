@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research — Latchan Chhetri</title>
+  <meta name="description" content="Latchan Chhetri's research on AI perception safety: robustness testing, failure awareness, manipulation detection and trustworthy evaluation of vision models.">
+  <meta name="author" content="Latchan Chhetri">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://latchan-ch.github.io/research.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Latchan Chhetri">
+  <meta property="og:title" content="Research — Latchan Chhetri">
+  <meta property="og:description" content="Latchan Chhetri's research on AI perception safety: robustness testing, failure awareness, manipulation detection and trustworthy evaluation of vision models.">
+  <meta property="og:url" content="https://latchan-ch.github.io/research.html">
+  <meta property="og:image" content="https://latchan-ch.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Latchan Chhetri — Making AI vision fail visibly, not silently">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Research — Latchan Chhetri">
+  <meta name="twitter:description" content="Latchan Chhetri's research on AI perception safety: robustness testing, failure awareness, manipulation detection and trustworthy evaluation of vision models.">
+  <meta name="twitter:image" content="https://latchan-ch.github.io/assets/img/og-image.png">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#070a10" id="theme-color">
+  <link rel="artifact-thumbnail" href="assets/img/og-image.png">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("lc-theme"); } catch (e) {}
+      if (!t) { try { t = sessionStorage.getItem("lc-theme"); } catch (e) {} }
+      if (!t) { var m = /lc-theme:(light|dark)/.exec(window.name || ""); if (m) t = m[1]; }
+      document.documentElement.setAttribute("data-mode", t === "light" ? "light" : "dark");
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "url": "https://latchan-ch.github.io/research.html",
+      "name": "Research — Latchan Chhetri",
+      "dateModified": "2026-12-02",
+      "about": {
+        "@id": "https://latchan-ch.github.io/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://latchan-ch.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Research",
+          "item": "https://latchan-ch.github.io/research.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="research">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="index.html">Latchan Chhetri</a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="evineura.html">Evineura</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="true">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="ph">
+      <div class="wrap">
+        <h1 id="ph" class="reveal">Research</h1>
+        <p class="lead reveal">All of my work sits under one umbrella: <strong>AI perception safety</strong>. Models that act on what they see should fail visibly, not silently.</p>
+      </div>
+    </section>
+    <section class="band band-tight" aria-label="Research pillars">
+      <div class="wrap">
+        <div class="themes">
+          <article class="theme reveal">
+            <svg class="theme-ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="7" width="30" height="26" rx="3"/><path class="hl" d="M19 7l-3 8 6 4-4 7 3 7"/><circle cx="12.5" cy="14" r="2"/></svg>
+            <h2>Robustness testing</h2>
+            <p>Finding out how and when vision models break when what they see is damaged, shifted or manipulated.</p>
+          </article>
+          <article class="theme reveal">
+            <svg class="theme-ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20s6-10 16-10 16 10 16 10-6 10-16 10S4 20 4 20z"/><circle class="hl" cx="20" cy="20" r="5" stroke-dasharray="3 2.4"/></svg>
+            <h2>Failure awareness</h2>
+            <p>Helping models recognise when they cannot see clearly, so they stop or ask for help instead of guessing.</p>
+          </article>
+          <article class="theme reveal">
+            <svg class="theme-ic" viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="22" height="18" rx="2.5"/><path d="M4 22l6-5 5 4 4-3 7 6"/><circle class="hl" cx="27" cy="25" r="6"/><path class="hl" d="M31.5 29.5 36 34"/></svg>
+            <h2>Manipulation detection</h2>
+            <p>Telling real images from fake and manipulated ones, so systems are not misled by what they are shown.</p>
+          </article>
+          <article class="theme reveal">
+            <svg class="theme-ic" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v28M12 34h16M8 12h24"/><path d="M8 12l-4 10h8zM32 12l-4 10h8z"/><circle class="hl" cx="20" cy="9" r="2.4"/></svg>
+            <h2>Trustworthy evaluation</h2>
+            <p>Building fair benchmarks that show whether a model really works, not just whether it scores well.</p>
+          </article>
+        </div>
+        <p class="next reveal"><a href="publications.html">See the publications</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© <span id="yr">2026</span> Latchan Chhetri</p>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
