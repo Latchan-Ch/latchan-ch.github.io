@@ -1,9 +1,9 @@
 window.SITE = {
-  lastUpdated: "2026-12-02",
+  lastUpdated: "2026-12-04",
   me: "Latchan Chhetri",
   cv: {
-    view: "https://drive.google.com/file/d/1qLDVCB0INJXtp6OPvYjrnWc_NVyiNhda/view?usp=sharing",
-    download: "https://drive.google.com/uc?export=download&id=1qLDVCB0INJXtp6OPvYjrnWc_NVyiNhda"
+    view: "https://drive.google.com/file/d/10FBheoracSxHHbL1wXq9PpZyfzjin03G/view?usp=sharing",
+    download: "https://drive.google.com/uc?export=download&id=10FBheoracSxHHbL1wXq9PpZyfzjin03G"
   },
 
   publications: [
