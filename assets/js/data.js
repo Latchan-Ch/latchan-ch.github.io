@@ -1,16 +1,3 @@
-/* =====================================================================
-   SITE CONTENT — edit this file to update the website.
-   ---------------------------------------------------------------------
-   To add a paper: copy one block in `publications`, paste it at the top
-   of the list, and change the fields. Rules:
-     - type:   "conference" | "journal" | "preprint"
-     - badges: any of "Oral", "Short oral", "CORE A", "Under review", "Preprint"
-     - authors: write markers right after the name: "*" equal contribution,
-                "†" corresponding author. Your name is bolded automatically.
-     - link:   DOI or URL. Leave "" if there is none (title won't be a link).
-   Also update `lastUpdated` when you change anything.
-   ===================================================================== */
-
 window.SITE = {
   lastUpdated: "2026-12-02",
   me: "Latchan Chhetri",
@@ -59,7 +46,7 @@ window.SITE = {
       venueShort: "ICCI",
       year: 2026,
       badges: ["Oral"],
-      link: ""
+      link: "https://doi.org/10.1109/SPACE70111.2026.11741890"
     },
     {
       type: "conference",
